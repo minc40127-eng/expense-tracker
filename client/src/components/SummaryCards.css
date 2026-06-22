@@ -1,0 +1,57 @@
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.summary-card {
+  background: var(--color-paper-raised);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.summary-card--balance {
+  background: var(--color-ledger);
+  border-color: var(--color-ledger);
+}
+
+.summary-card--balance .summary-label {
+  color: rgba(246, 242, 234, 0.75);
+}
+
+.summary-card--balance .summary-value--income,
+.summary-card--balance .summary-value--expense {
+  color: var(--color-paper-raised);
+}
+
+.summary-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  letter-spacing: 0.02em;
+}
+
+.summary-value {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.summary-value--income {
+  color: var(--color-income);
+}
+
+.summary-value--expense {
+  color: var(--color-expense);
+}
+
+@media (max-width: 640px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
